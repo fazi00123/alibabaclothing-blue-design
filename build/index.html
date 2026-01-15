@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Baba Clothing</title>
+  <link href="./assets/css/style.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Hide scrollbar for Chrome, Safari and Opera */
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    /* Hide scrollbar for IE, Edge and Firefox */
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      /* IE and Edge */
+      scrollbar-width: none;
+      /* Firefox */
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="flex items-center">
+        <!-- Logo Icon Placeholder (or SVG) -->
+        <svg class="w-8 h-8 text-gray-900 mr-2" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M4 3a2 2 0 100 4h12a2 2 0 100-4H4z" />
+          <path fill-rule="evenodd"
+            d="M3 8h14v7a2 2 0 01-2 2H5a2 2 0 01-2-2V8zm5 3a1 1 0 011-1h2a1 1 0 110 2H9a1 1 0 01-1-1z"
+            clip-rule="evenodd" />
+        </svg>
+        <div class="text-xl font-bold tracking-brand text-gray-900">Ali Baba Clothing</div>
+      </div>
+
+      <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-600">
+        <a href="shop.html" class="hover:text-blue-600">Shop</a>
+        <a href="#mens" class="hover:text-blue-600">Men</a>
+        <a href="#kids" class="hover:text-blue-600">Kids</a> <!-- Changed to anchor link -->
+        <a href="#access-slider" class="hover:text-blue-600">Accessories</a> <!-- Changed to anchor link -->
+      </nav>
+
+      <div class="flex items-center space-x-4">
+        <button class="text-gray-500 hover:text-blue-600">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+          </svg>
+        </button>
+        <div class="relative group">
+          <button class="text-gray-500 hover:text-blue-600">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+            </svg>
+          </button>
+          <!-- Shopping Cart Count Badge (Optional) -->
+        </div>
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden text-gray-500 hover:text-blue-600 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+      class="hidden md:hidden bg-white border-t border-gray-100 absolute top-full left-0 w-full shadow-lg">
+      <nav class="flex flex-col p-4 space-y-3 font-medium text-gray-600">
+        <a href="shop.html" class="hover:text-blue-600 py-2 border-b border-gray-50">Shop</a>
+        <a href="#mens" class="hover:text-blue-600 py-2 border-b border-gray-50">Men</a>
+        <a href="#kids" class="hover:text-blue-600 py-2 border-b border-gray-50">Kids</a>
+        <a href="#access-slider" class="hover:text-blue-600 py-2 border-b border-gray-50">Accessories</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative h-screen flex items-center bg-gray-900">
+    <div class="absolute inset-0">
+      <img src="./assets/images/hero_background.png" alt="Hero Background"
+        class="w-full h-full bg-cover bg-no-repeat bg-center object-cover opacity-80">
+      <div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent"></div>
+    </div>
+    <div class="container mx-auto px-4 relative z-10 text-white">
+      <h1 class="text-5xl md:text-6xl font-bold mb-4">Ali Baba <br> <span class="text-blue-500">Clothing</span></h1>
+      <p class="text-lg md:text-xl mb-8 max-w-lg text-gray-200">Premium fashion essentials crafted with precision.
+        Elevate your style with our curated collections.</p>
+      <div class="flex space-x-4">
+        <a href="#mens"
+          class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded text-sm font-medium transition">Shop Men</a>
+        <a href="#"
+          class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 text-white px-8 py-3 rounded text-sm font-medium transition">Shop
+          Kids</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Men's Collection -->
+  <section id="mens" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-end mb-8">
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-2">Men's Collection</h2>
+          <p class="text-gray-500 text-sm">Refined essentials for the modern man</p>
+        </div>
+        <div class="flex space-x-2">
+          <button id="men-prev"
+            class="w-8 h-8 border border-gray-300 flex items-center justify-center text-gray-500 hover:bg-gray-100">&lt;</button>
+          <button id="men-next"
+            class="w-8 h-8 border border-gray-300 flex items-center justify-center text-gray-500 hover:bg-gray-100">&gt;</button>
+        </div>
+      </div>
+
+      <div id="men-slider" class="flex overflow-x-auto gap-8 scroll-smooth hide-scrollbar snap-x snap-mandatory pb-4">
+        <!-- Product 1 -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-gray-100 h-80 w-full mb-4 relative overflow-hidden flex items-center justify-center">
+            <img src="./assets/images/mens_1.png" alt="Premium Hoodie" class="h-full w-full object-cover">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Premium Hoodie</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 4,500</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+        <!-- Product 2 -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-gray-100 h-80 w-full mb-4 relative overflow-hidden flex items-center justify-center">
+            <img src="./assets/images/mens_2.png" alt="Classic Polo" class="h-full w-full object-cover">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Classic Polo</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 2,800</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+        <!-- Product 3 -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-gray-100 h-80 w-full mb-4 relative overflow-hidden flex items-center justify-center">
+            <img src="./assets/images/mens_3.png" alt="Essential T-Shirt" class="h-full w-full object-cover">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Essential T-Shirt</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 1,500</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+        <!-- Product 4 -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-gray-100 h-80 w-full mb-4 relative overflow-hidden flex items-center justify-center">
+            <img src="./assets/images/mens_4.png" alt="Tailored Chinos" class="h-full w-full object-cover">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Tailored Chinos</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 3,500</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+        <!-- Product 1 Duplicate -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-gray-100 h-80 w-full mb-4 relative overflow-hidden flex items-center justify-center">
+            <img src="./assets/images/mens_1.png" alt="Premium Hoodie" class="h-full w-full object-cover">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Premium Hoodie</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 4,500</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+        <!-- Product 2 Duplicate -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-gray-100 h-80 w-full mb-4 relative overflow-hidden flex items-center justify-center">
+            <img src="./assets/images/mens_2.png" alt="Classic Polo" class="h-full w-full object-cover">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Classic Polo</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 2,800</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kids' Collection -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-end mb-8">
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-2">Kids' Collection</h2>
+          <p class="text-gray-500 text-sm">Comfortable, durable, and stylish</p>
+        </div>
+        <div class="flex space-x-2">
+          <button id="kids-prev"
+            class="w-8 h-8 border border-gray-300 flex items-center justify-center text-gray-500 hover:bg-gray-100bg-white">&lt;</button>
+          <button id="kids-next"
+            class="w-8 h-8 border border-gray-300 flex items-center justify-center text-gray-500 hover:bg-gray-100 bg-white">&gt;</button>
+        </div>
+      </div>
+
+      <div id="kids-slider" class="flex overflow-x-auto gap-8 scroll-smooth hide-scrollbar snap-x snap-mandatory pb-4">
+        <!-- Product 1 -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-white h-64 w-full mb-4 relative overflow-hidden flex items-center justify-center p-4">
+            <img src="./assets/images/kids_1.png" alt="Kids Hoodie" class="max-h-full max-w-full object-contain">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Kids Hoodie</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 2,600</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+        <!-- Product 2 -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-white h-64 w-full mb-4 relative overflow-hidden flex items-center justify-center p-4">
+            <img src="./assets/images/kids_2.png" alt="Kids T-Shirt" class="max-h-full max-w-full object-contain">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Kids T-Shirt</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 1,200</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+        <!-- Product 3 -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-white h-64 w-full mb-4 relative overflow-hidden flex items-center justify-center p-4">
+            <img src="./assets/images/kids_3.png" alt="Kids Jogger" class="max-h-full max-w-full object-contain">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Kids Jogger</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 2,000</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+        <!-- Product 4 -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-white h-64 w-full mb-4 relative overflow-hidden flex items-center justify-center p-4">
+            <img src="./assets/images/kids_4.png" alt="Girls Denim Jacket" class="max-h-full max-w-full object-contain">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Girls Denim Jacket</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 3,200</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+        <!-- Product 1 Duplicate -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-white h-64 w-full mb-4 relative overflow-hidden flex items-center justify-center p-4">
+            <img src="./assets/images/kids_1.png" alt="Kids Hoodie" class="max-h-full max-w-full object-contain">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Kids Hoodie</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 2,600</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+        <!-- Product 2 Duplicate -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-white h-64 w-full mb-4 relative overflow-hidden flex items-center justify-center p-4">
+            <img src="./assets/images/kids_2.png" alt="Kids T-Shirt" class="max-h-full max-w-full object-contain">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Kids T-Shirt</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 1,200</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Accessories -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-end mb-8">
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-2">Accessories</h2>
+          <p class="text-gray-500 text-sm">The finishing touches</p>
+        </div>
+        <div class="flex space-x-2">
+          <button id="access-prev"
+            class="w-8 h-8 border border-gray-300 flex items-center justify-center text-gray-500 hover:bg-gray-100">&lt;</button>
+          <button id="access-next"
+            class="w-8 h-8 border border-gray-300 flex items-center justify-center text-gray-500 hover:bg-gray-100">&gt;</button>
+        </div>
+      </div>
+
+      <div id="access-slider"
+        class="flex overflow-x-auto gap-8 scroll-smooth hide-scrollbar snap-x snap-mandatory pb-4">
+        <!-- Product 1 -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-gray-50 h-64 w-full mb-4 relative overflow-hidden flex items-center justify-center p-6">
+            <img src="./assets/images/access_1.png" alt="Leather Belt"
+              class="max-h-full max-w-full object-contain mix-blend-multiply">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Leather Belt</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 2,200</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+        <!-- Product 2 -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-gray-50 h-64 w-full mb-4 relative overflow-hidden flex items-center justify-center p-6">
+            <img src="./assets/images/access_2.png" alt="Classic Cap"
+              class="max-h-full max-w-full object-contain mix-blend-multiply">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Classic Cap</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 1,500</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+        <!-- Product 3 -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-gray-50 h-64 w-full mb-4 relative overflow-hidden flex items-center justify-center p-6">
+            <img src="./assets/images/access_3.png" alt="Premium Socks"
+              class="max-h-full max-w-full object-contain mix-blend-multiply">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Premium Socks</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 800</p>
+          <a href="product.html"
+            class="block text-center w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</a>
+        </div>
+        <!-- Product 4 -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-gray-50 h-64 w-full mb-4 relative overflow-hidden flex items-center justify-center p-6">
+            <img src="./assets/images/access_4.png" alt="Wool Scarf"
+              class="max-h-full max-w-full object-contain mix-blend-multiply">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Wool Scarf</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 2,500</p>
+          <button
+            class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</button>
+        </div>
+        <!-- Product 1 Duplicate -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-gray-50 h-64 w-full mb-4 relative overflow-hidden flex items-center justify-center p-6">
+            <img src="./assets/images/access_1.png" alt="Leather Belt"
+              class="max-h-full max-w-full object-contain mix-blend-multiply">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Leather Belt</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 2,200</p>
+          <button
+            class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</button>
+        </div>
+        <!-- Product 2 Duplicate -->
+        <div class="group min-w-[280px] w-full sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)] flex-shrink-0 snap-start">
+          <div class="bg-gray-50 h-64 w-full mb-4 relative overflow-hidden flex items-center justify-center p-6">
+            <img src="./assets/images/access_2.png" alt="Classic Cap"
+              class="max-h-full max-w-full object-contain mix-blend-multiply">
+          </div>
+          <h3 class="text-sm font-bold text-gray-900">Classic Cap</h3>
+          <p class="text-xs text-gray-500 mb-3">Rs. 1,500</p>
+          <button
+            class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs uppercase font-bold tracking-wider transition">Buy
+            Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12 text-xs">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-start">
+        <div class="mb-8 md:mb-0 max-w-xs">
+          <div class="flex items-center mb-4">
+            <svg class="w-6 h-6 text-white mr-2" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M4 3a2 2 0 100 4h12a2 2 0 100-4H4z" />
+              <path fill-rule="evenodd"
+                d="M3 8h14v7a2 2 0 01-2 2H5a2 2 0 01-2-2V8zm5 3a1 1 0 011-1h2a1 1 0 110 2H9a1 1 0 01-1-1z"
+                clip-rule="evenodd" />
+            </svg>
+            <div class="text-lg font-bold tracking-brand">Ali Baba Clothing</div>
+          </div>
+          <p class="text-gray-400 leading-relaxed">Premium fashion essentials crafted with precision. Elevate your style
+            with our curated collections for the whole family.</p>
+        </div>
+
+        <div class="flex space-x-16">
+          <div>
+            <h4 class="font-bold mb-4 uppercase text-gray-500 tracking-wider">Shop</h4>
+            <ul class="space-y-2 text-gray-300">
+              <li><a href="#" class="hover:text-white">Men</a></li>
+              <li><a href="#" class="hover:text-white">Kids</a></li>
+              <li><a href="#" class="hover:text-white">Accessories</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold mb-4 uppercase text-gray-500 tracking-wider">Contact</h4>
+            <ul class="space-y-2 text-gray-300">
+              <li>info@alibaba-clothing.com</li>
+              <li>+92 300 1234567</li>
+              <li>Lahore, Pakistan</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-500">
+        <p>&copy; 2026 Ali Baba Clothing. All rights reserved.</p>
+        <div class="flex items-center space-x-2 mt-4 md:mt-0">
+          <span class="text-[10px] uppercase tracking-widest">Powered by RISS</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+
+    if (btn && menu) {
+      btn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+      });
+    }
+
+    // Slider Logic
+    const setupSlider = (prevId, nextId, sliderId) => {
+      const prevBtn = document.getElementById(prevId);
+      const nextBtn = document.getElementById(nextId);
+      const slider = document.getElementById(sliderId);
+
+      if (prevBtn && nextBtn && slider) {
+        nextBtn.addEventListener('click', () => {
+          // Get the width of the first item
+          const card = slider.querySelector('.group');
+          if (card) {
+            const cardWidth = card.offsetWidth;
+            // Get the gap value (defaulting to 32px/2rem if calculation fails, but computed style is safer)
+            const style = window.getComputedStyle(slider);
+            const gap = parseFloat(style.gap) || 32;
+
+            slider.scrollBy({ left: cardWidth + gap, behavior: 'smooth' });
+          }
+        });
+
+        prevBtn.addEventListener('click', () => {
+          const card = slider.querySelector('.group');
+          if (card) {
+            const cardWidth = card.offsetWidth;
+            const style = window.getComputedStyle(slider);
+            const gap = parseFloat(style.gap) || 32;
+
+            slider.scrollBy({ left: -(cardWidth + gap), behavior: 'smooth' });
+          }
+        });
+      }
+    };
+
+    setupSlider('men-prev', 'men-next', 'men-slider');
+    setupSlider('kids-prev', 'kids-next', 'kids-slider');
+    setupSlider('access-prev', 'access-next', 'access-slider');
+  </script>
+</body>
+
+</html>
